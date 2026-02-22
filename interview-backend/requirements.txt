@@ -1,7 +1,7 @@
 fastapi
 uvicorn
 python-multipart
-SpeechRecognition
+openai-whisper
 google-generativeai
 gTTS
 pydub
